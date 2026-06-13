@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Project-specific data and models
+# Assuming your trained weights or raw datasets should not be committed
+data/
+!data/test_features.csv
+
+models/*
+
+# EXCEPT the model.onnx file, which we are tracking with Git LFS
+!models/seizure_detector_v4.onnx
+!models/seizure_detector_v4.txt
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables (Best practice to keep these out of git)
+.env
+.flaskenv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
