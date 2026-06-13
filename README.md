@@ -10,7 +10,7 @@ A robust, high-performance machine learning pipeline for automated EEG seizure d
 
 ## 🚀 Key Features
 
-* **Dynamic Channel Mapping**: Automatically handles EEG files with varying channel counts or configurations, padding missing channels with zero-values to ensure structural integrity.
+* **Dynamic Channel Mapping**: Automatically handles EEG files with varying channel counts (upto 23) or configurations, padding missing channels with zero-values to ensure structural integrity.
 * **Production-Ready Inference**: Uses `ONNX Runtime` for C++ optimized performance, allowing for sub-millisecond inference in hosted backend environments.
 * **Comprehensive Feature Engineering**: Extracts 32 complex features per channel, including:
     * **Frequency Domain**: Welch PSD, Band Powers (Delta, Theta, Alpha, Beta, Gamma), Spectral Entropy.
